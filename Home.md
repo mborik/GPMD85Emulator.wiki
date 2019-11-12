@@ -1,30 +1,44 @@
 # GPMD85Emulator
+- multiplatform GNU/GPL emulator of the Tesla PMD 85, an 8-bit personal
+  micro-computer produced in 80s of 20th century in former Czechoslovakia
 
-Multiplatform GNU/GPL emulator of the Tesla PMD 85, an 8-bit personal micro-computer and all its compatible models produced in eighties of 20th century in former Czechoslovakia.
+> Notice that GPMD85Emulator is not aimed to build and run on Windows,
+> because there is our much better and feature-rich PMD 85 Emulator
+> specifically for this platform (https://pmd85.borik.net/wiki/Emulator)
 
-## Required libraries
-* SDL - Simple DirectMedia Library  `[ libSDL >= 1.2 < 2.0 ]`
+## AUTHORS:
+- **mborik** _[Martin Bórik]_
+  - leader programmer of this *nix port based on SDL
+- **rombor** _[Roman Bórik]_
+  - original Windows code and emulation of CPU and chips
+- **ub880d**
+  - support developer, maintainer, tester
 
-## Authors
-* **mborik** [Martin Bórik] - leader programmer of this *nix port based on SDL
-* **rombor** [Roman Bórik] - original Windows code and emulation of CPU and chips
-* **ub880d** - support developer, lead-tester and bug-finder
+### SPECIAL THANKS FOR THE SUPPORT:
+- **ikon/SinDiKat**
+  - translation of comments sk>en, testing and support
+- **mikezt/zeroteam**
+  - quick-search in file-selector, bugfixing and testing
+- **Cizo/SinDiKat**
+  - testing and support
+- **Staon**
+  - fixing compatibility bug in file-selector's ScanDir
 
-## Thanks:
-* **ikon/SinDiKat** - translation of comments in classes from slovak language
-* **mike/zeroteam** - quick-search in file-selector and beta-testing
-* **Staon** - fixing compatibility bug in file-selector's ScanDir
+## REQUIRED LIBRARIES:
+- **SDL - Simple DirectMedia Library** _(v2.0.x)_
 
-## Hotkeys:
-* function **`[f]`** keys are any of Alt|Win|Mac|Meta keys
-* main menu appear with **`[f]+F1`** or with the "menu key"
-* for start/stop of tape emulator use **`[f]+P`** hotkey
+## HOTKEYS:
+- function `[f]` keys are any of Alt, Win, Mac or Meta keys
+- main menu appear with `[f]+F1` or with the "menu key"
+- for start/stop of tape emulator use `[f]+P` hotkey
 
-## Installation:
-* run script `./configure`, then `make`
-* you can install application to the system dirs with `make install` under root
-* in case of auto-config problems, you can try to `autoreconf -vfi`, or `automake -af` _(but you will need autotools package)_.
+## INSTALLATION:
+- check [installation guide](INSTALL.md) for prerequisites.
+- generate configuration scripts with `autoreconf -vfi`
+  _(you will need autotools package)_
+- run script `./configure`
+- then `make` to build
+- _(optional)_ install to the system dirs with `sudo make install`
 
-## Configuration parameters:
-* to enable/disable OpenGL functionality you need to run configuration with optional parameter: `./configure --with-opengl` or `--without-opengl`.
-* to enable trace informations use `--enable-trace` parameter in configure.
+## CONFIGURATION PARAMETERS:
+- to enable trace informations use `./configure --enable-trace`.
